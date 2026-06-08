@@ -1,0 +1,50 @@
+{
+  "lead": {
+    "nome": "Camfella e Amato Advogados - Advocacia Trabalhista Patronal, Cível e Empresarial",
+    "nicho": "Advogado trabalhista",
+    "cidade": "São Carlos",
+    "telefone": "(16) 3419-9172",
+    "whatsapp": "551634199172"
+  },
+  "idv": {
+    "logo_url": "runs/2026-06-08_advocacia_sao-carlos-sp/06_rebuilds/camfella-e-amato-advogados-advocacia-trabalhista-patronal-ci/logo.png",
+    "cores": {
+      "primaria": "#000000",
+      "secundaria": "#9b9b9b",
+      "fundo": "#eeeeee",
+      "texto": "#000000"
+    },
+    "fontes": {
+      "titulo": "Source Sans Pro",
+      "corpo": "Source Sans Pro"
+    },
+    "tom": "",
+    "idv_consistente": false
+  },
+  "conteudo": {
+    "headline_original": "Início",
+    "servicos": [
+      "Área de Atuação",
+      "Equipe"
+    ],
+    "sobre": "Endereço: Rua Conde do Pinhal nº 2.267 - Condomínio Edifício Rotary Club",
+    "reputacao": {
+      "rating": 4.9,
+      "reviews": 65,
+      "rank": "referência na região"
+    }
+  },
+  "corrigir": [
+    "mobile-first responsivo",
+    "carregamento < 2s",
+    "CTA de agendamento acima do fold + WhatsApp flutuante",
+    "avaliações do Google em destaque",
+    "https sem mixed content",
+    "visual contemporâneo (2026)"
+  ],
+  "_fonte": {
+    "website_status": "has_site",
+    "website_raw_url": "http://www.camfellaeamato.com.br/",
+    "idv_raw_error": null
+  }
+}

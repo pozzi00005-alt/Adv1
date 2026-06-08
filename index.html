@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Camfella e Amato Advogados — Advocacia Empresarial em São Carlos</title>
+<meta name="description" content="Escritório de advocacia empresarial em São Carlos. Trabalhista patronal, cível, empresarial e tributário. 4,9★ com 65 avaliações no Google."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  :root{
+    --navy:#0f2742; --navy-2:#163350; --gold:#c8a24e; --gold-2:#b8923e;
+    --ink:#16202c; --muted:#5b6ب72; --muted:#5b6772; --line:#e6e9ee; --bg:#ffffff; --soft:#f5f7fa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:'Lora',Georgia,serif;line-height:1.15;color:var(--navy)}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 20px}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--gold);color:#1a1407;font-weight:700;padding:14px 24px;border-radius:8px;font-size:.95rem;border:none;cursor:pointer;transition:.15s;min-height:48px}
+  .btn:hover{background:var(--gold-2)}
+  .btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,39,66,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Lora',serif;font-weight:700;font-size:1.15rem;letter-spacing:.02em}
+  .brand .mark{width:34px;height:34px;border:2px solid var(--gold);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;font-size:.8rem}
+  .nav-links{display:none;gap:28px;align-items:center}
+  .nav-links a{color:#cdd6e2;font-size:.9rem;font-weight:500}
+  .nav-links a:hover{color:#fff}
+  .nav .btn{padding:10px 18px;min-height:42px;font-size:.85rem}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;background:radial-gradient(circle,rgba(200,162,78,.18),transparent 70%)}
+  .hero-inner{padding:64px 0 72px;position:relative;z-index:1}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#e7c87a;font-size:.78rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+  .hero h1{color:#fff;font-size:clamp(2rem,6vw,3.2rem);max-width:16ch}
+  .hero p.lead{color:#c4d0df;font-size:clamp(1rem,2.5vw,1.18rem);margin:18px 0 30px;max-width:52ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .trust{display:flex;align-items:center;gap:14px;margin-top:34px;flex-wrap:wrap}
+  .stars{color:var(--gold);font-size:1.1rem;letter-spacing:2px}
+  .trust b{color:#fff} .trust span{color:#9fb0c4;font-size:.9rem}
+
+  /* Sections */
+  section{padding:64px 0}
+  .eyebrow{color:var(--gold-2);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:10px}
+  .sec-h{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:8px}
+  .sec-sub{color:var(--muted);max-width:60ch;margin-bottom:36px}
+
+  /* Prova social */
+  .proof{background:var(--soft)}
+  .proof-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  .proof-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;text-align:center}
+  .proof-num{font-family:'Lora',serif;font-size:2.4rem;color:var(--navy);font-weight:700;line-height:1}
+  .proof-card .stars{font-size:1.2rem}
+  .proof-label{color:var(--muted);font-size:.9rem;margin-top:6px}
+
+  /* Serviços */
+  .svc-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  .svc{border:1px solid var(--line);border-radius:14px;padding:26px;transition:.18s;background:#fff}
+  .svc:hover{border-color:var(--gold);box-shadow:0 8px 30px rgba(15,39,66,.07);transform:translateY(-2px)}
+  .svc .ic{width:46px;height:46px;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .svc h3{font-size:1.15rem;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:.94rem}
+
+  /* Sobre / faixa */
+  .about{background:var(--navy);color:#fff}
+  .about h2{color:#fff} .about .sec-sub{color:#b9c6d6}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:10px}
+  .feat{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:18px}
+  .feat .ck{color:var(--gold);flex-shrink:0;margin-top:2px}
+  .feat b{display:block;margin-bottom:2px}
+  .feat span{color:#aebccd;font-size:.9rem}
+
+  /* CTA final / contato */
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:24px}
+  .contact-card{border:1px solid var(--line);border-radius:14px;padding:28px;background:#fff}
+  .contact-card h3{font-size:1.2rem;margin-bottom:14px}
+  .info-row{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;color:var(--ink);font-size:.95rem}
+  .info-row .ic2{color:var(--gold-2);flex-shrink:0}
+  .info-row span{color:var(--muted)}
+
+  /* Footer */
+  footer{background:#0b1d33;color:#9fb0c4;padding:40px 0;font-size:.85rem}
+  .foot-top{display:flex;flex-direction:column;gap:14px;justify-content:space-between;align-items:flex-start}
+  .foot-brand{color:#fff;font-family:'Lora',serif;font-size:1.1rem}
+  .foot-legal{border-top:1px solid rgba(255,255,255,.08);margin-top:24px;padding-top:18px;line-height:1.7}
+
+  /* WhatsApp flutuante */
+  .wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);transition:.15s}
+  .wa:hover{transform:scale(1.06)}
+
+  @media(min-width:720px){
+    .nav-links{display:flex}
+    .proof-grid{grid-template-columns:repeat(3,1fr)}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .about-grid{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1.2fr 1fr}
+    .foot-top{flex-direction:row;align-items:center}
+  }
+  @media(min-width:980px){ .svc-grid{grid-template-columns:repeat(4,1fr)} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="mark">CA</span> Camfella&nbsp;e&nbsp;Amato</div>
+    <nav class="nav-links">
+      <a href="#atuacao">Atuação</a>
+      <a href="#sobre">O escritório</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/551634199172?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20com%20um%20advogado." target="_blank" rel="noopener">Falar com advogado</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding:0">
+  <div class="wrap hero-inner">
+    <span class="pill">★ 4,9 no Google · 65 avaliações · São Carlos</span>
+    <h1>Advocacia empresarial que protege o caixa da sua empresa.</h1>
+    <p class="lead">Atuação trabalhista patronal, cível, empresarial e tributária — com estratégia preventiva para resolver problemas antes que eles virem processo.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/551634199172?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20an%C3%A1lise%20do%20caso%20da%20minha%20empresa." target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#atuacao">Ver áreas de atuação</a>
+    </div>
+    <div class="trust">
+      <span class="stars">★★★★★</span>
+      <span><b>4,9</b> de 5 · <b>65</b> avaliações reais no Google</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section class="proof" id="avaliacoes">
+  <div class="wrap">
+    <div class="proof-grid">
+      <div class="proof-card"><div class="stars">★★★★★</div><div class="proof-num">4,9</div><div class="proof-label">Nota no Google</div></div>
+      <div class="proof-card"><div class="proof-num">65</div><div class="proof-label">Avaliações de clientes</div></div>
+      <div class="proof-card"><div class="proof-num">São&nbsp;Carlos</div><div class="proof-label">Referência regional em direito empresarial</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS DE ATUAÇÃO -->
+<section id="atuacao">
+  <div class="wrap">
+    <div class="eyebrow">Áreas de atuação</div>
+    <h2 class="sec-h">Soluções jurídicas para a sua empresa</h2>
+    <p class="sec-sub">Atuação focada em prevenir riscos e resolver conflitos com segurança jurídica — para a empresa operar tranquila.</p>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a24e" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87"/></svg></div>
+        <h3>Trabalhista Patronal</h3>
+        <p>Defesa da empresa em reclamações, auditoria de passivos e prevenção de litígios trabalhistas.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a24e" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg></div>
+        <h3>Cível e Empresarial</h3>
+        <p>Contratos, recuperação de crédito, societário e a rotina jurídica do seu negócio.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a24e" stroke-width="2"><path d="M12 2v20M5 5h14M5 12h14"/></svg></div>
+        <h3>Tributário</h3>
+        <p>Planejamento tributário, redução de carga fiscal e defesa em execuções e autuações.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c8a24e" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Compliance</h3>
+        <p>Estruturação de governança e conformidade para reduzir riscos e custos da operação.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--gold)">O escritório</div>
+    <h2 class="sec-h">Estratégia jurídica que gera resultado para o negócio</h2>
+    <p class="sec-sub">Advocacia empresarial em São Carlos com foco em decisões que protegem o caixa, reduzem custos e dão previsibilidade à empresa.</p>
+    <div class="about-grid">
+      <div class="feat"><span class="ck">✓</span><div><b>Atendimento direto com o advogado</b><span>Você fala com quem cuida do seu caso, sem intermediários.</span></div></div>
+      <div class="feat"><span class="ck">✓</span><div><b>Visão preventiva</b><span>Resolvemos antes de virar processo — e, se houver, com o caminho mais seguro.</span></div></div>
+      <div class="feat"><span class="ck">✓</span><div><b>Foco no negócio</b><span>Decisões jurídicas pensadas no impacto financeiro da sua empresa.</span></div></div>
+      <div class="feat"><span class="ck">✓</span><div><b>Reputação comprovada</b><span>4,9★ com 65 avaliações de clientes no Google.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap">
+    <div class="eyebrow">Contato</div>
+    <h2 class="sec-h">Vamos analisar o caso da sua empresa</h2>
+    <p class="sec-sub">Primeira conversa para entender a sua situação e indicar o melhor caminho. Resposta rápida pelo WhatsApp.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Fale agora com um advogado</h3>
+        <div class="info-row"><span class="ic2">📍</span><span>Rua Conde do Pinhal, 2.267 — Ed. Rotary Club, Centro, São Carlos – SP</span></div>
+        <div class="info-row"><span class="ic2">📞</span><span>(16) 3419-9172</span></div>
+        <div class="info-row"><span class="ic2">🕘</span><span>Segunda a sexta, 9h às 18h</span></div>
+        <a class="btn" style="margin-top:8px" href="https://wa.me/551634199172?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener">Agendar conversa no WhatsApp</a>
+      </div>
+      <div class="contact-card" style="background:var(--soft);display:flex;flex-direction:column;justify-content:center">
+        <div class="stars" style="font-size:1.3rem">★★★★★</div>
+        <div class="proof-num" style="margin:6px 0">4,9 / 5</div>
+        <p style="color:var(--muted);font-size:.92rem">A nota que 65 clientes deram ao escritório no Google. A confiança de quem já foi atendido.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">Camfella e Amato Advogados</div>
+      <div>Advocacia empresarial · São Carlos – SP</div>
+    </div>
+    <div class="foot-legal">
+      Rua Conde do Pinhal, 2.267 — Ed. Rotary Club, Centro, São Carlos – SP · (16) 3419-9172<br>
+      © 2026 Camfella e Amato Advogados. Todos os direitos reservados. Conteúdo de caráter informativo, em conformidade com o Código de Ética da OAB.
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/551634199172?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20escrit%C3%B3rio." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.017-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+</body>
+</html>
